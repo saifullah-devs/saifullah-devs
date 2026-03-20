@@ -2,7 +2,7 @@
 
 I am a final-year Computer Science student (BSCS) at NUML, Faisalabad, passionate about building clean, scalable applications. I specialize in cross-platform mobile development and robust backend architectures, with a strong, growing interest in Machine Learning and Data Science. 
 
-I am currently preparing for the NSCT and actively working towards my goal of pursuing a Ph.D. in Computer Science in China! 🇨🇳
+I am currently preparing for the NSCT and actively working towards my goal of of becoming a Full-Stack Software Engineer, bridging the gap between seamless mobile experiences and high-performance backend systems.
 
 ## 🚀 What I'm Working On
 
